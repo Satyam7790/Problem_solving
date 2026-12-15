@@ -19,12 +19,16 @@ a = int(input())
 #         ans += 1
 #     print(ans)
 
-ans = 0 
-while a > 0 :
-    ans = a%10 
-    a//= 10
-print(ans)
+# ans = 0 
+# while a > 0 :
+#     ans = a%10 
+#     a//= 10
+# print(ans)
         
+for i in range(1,int(a**0.5)+1):
+    if a%i ==0 :
+        print(i)
+        print(a//i)
 
     
 
