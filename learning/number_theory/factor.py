@@ -22,7 +22,7 @@ num = int(input())
 #                 continue 
 #             print(j)
 #             print(i//j)
-
+# complexity : o(n*squareroot(n))
 
 # iterating over multiples / sieve of divisors (to find count of divisors from 1 to n )
 
@@ -32,6 +32,9 @@ for i in range(1,num+1):
     for j in range(i,num+1,i):
         cnt[j] += 1
 print(cnt)
+
+# complexity : o(nlogn)
+
 
 
 
