@@ -50,15 +50,15 @@ using namespace std ;
 //  datatype while traversing the list , it automatically considers that 
 // but with auto u should alreasy kniw the datatypre of the variable then u csn use it 
 
-int add(int a , int b){
-    return a + b ;
-}
+// int add(int a , int b){
+//     return a + b ;
+// }
 
-int main(){
-    int x , y ;
-    cin >> x >> y ;
-    cout << add(x,y) ;
-}
+// int main(){
+//     int x , y ;
+//     cin >> x >> y ;
+//     cout << add(x,y) ;
+// }
 
 // if ur using a function which returns nothing , in place of datatype write void 
 // if u have two parameter but passs only one argument then it wil be an err
@@ -67,3 +67,161 @@ int main(){
 // INT_MAX is ax int value in c++ , if we do int_max + 1 then the valeu which would come will be INT_MIN
 // this is called overflow , its like a circle loop ;
 
+// int main(){
+//     ios::sync_with_stdio(false); cin.tie(NULL) ;
+// }
+// this is fastio , it decreases the runtime
+// when using fastio use /n not endl
+
+// int main(){
+//     int k , s ;
+//     cin >> k >> s ;
+//     int cnt = 0 ;
+
+//     for(int i = 0 ; i <= k ; i++){
+//         for(int j = 0; j <= k ; j++){
+//             for(int z = 0; z<=k ; z++){
+//                 if(i+j+z ==s){
+//                     cnt += 1 ;
+
+//                 }
+//             }
+//         }
+//     }
+//     cout << cnt ;
+// }
+
+// int main(){
+//     int k , s ;
+//     cin >> k >> s ;
+//     int z = 0 ;
+//     int ans = 0 ;
+
+//     for (int i = 0 ; i <= k ; i++){
+//         for (int j = 0 ; j <= k ; j++){
+//             z = s-i-j ;
+//             if (z >= 0 && z <=k){
+//                 ans ++ ;
+//             }
+            
+//         }
+//     }
+//     cout << ans ;
+// }
+
+
+// int main(){
+//     int n ;
+//     int arr[1000] ;
+//     cin >> n ;
+//     for(int j ; j < n ; j++){
+//         cin >> arr[j] ;
+//     }
+//     int even_cnt = 0 ;
+//     int odd_cnt = 0;
+//     int positive_cnt = 0 ;
+//     int negative_cnt = 0 ;
+
+//     for(int i = 0;i<n;i++){
+//         if (arr[i] == 0){
+//             even_cnt += 1 ;
+//             continue ;
+//         }
+//         if(arr[i]%2 ==0){
+//             if (arr[i] > 0){
+//                 even_cnt += 1 ;
+//                 positive_cnt += 1 ;
+//             }
+//             else{
+//                 even_cnt += 1 ;
+//                 negative_cnt += 1 ;
+//             }
+//         }
+//         if (arr[i] %2 != 0){
+//             if (arr[i]>0){
+//                 odd_cnt += 1 ;
+//                 positive_cnt += 1;
+
+//             }
+//             else{
+//                 odd_cnt ++ ;
+//                 negative_cnt ++ ;
+//             }
+//         }
+//     }
+//     cout << "Even:" << even_cnt << endl ;
+//     cout << "Odd :" << odd_cnt << endl ;
+//     cout << "Positive :" << positive_cnt << endl ;
+//     cout << "Negative :" << negative_cnt << endl ;
+// }
+
+// int fib(int n){
+//     if(n <= 1){
+//         return 0 ;
+//     }
+//     if(n==2){
+//         return 1 ;
+//     }
+//     return fib(n-1)+fib(n-2) ;
+   
+// }
+
+// int main(){
+//     int n ;
+//     cin >> n ;
+//     cout << fib(n) ;
+// }
+
+// int main(){
+//     int n ;
+//     cin >> n ;
+
+//     int first = 0;
+//     int second = 1;
+//     int third = 0 ;
+//     if (n<=1){
+//         cout << first ;
+//     } 
+//     if (n ==2){
+//         cout << second ;
+//     }
+//     if(n>2){
+//         while (n > 2){
+//             third = first + second ;
+//             first = second ;
+//             second = third ;
+//             n-- ;
+//         } 
+//         cout << third ;
+//     }
+
+// }
+
+// int main(){
+//     long long n ;
+//     cin >> n ;
+//     int arr[n] ;
+//     arr[0] = 0 ;
+//     arr[1] = 1 ;
+//     int i = 2 ;
+//     while (i<n){
+//         arr[i] = arr[i-1]+arr[i-2] ;
+//         i++ ;
+//     }
+//     cout <<arr[i-1] ;
+
+// }
+// int main(){
+//     double n , m , a ;
+//     cin >> n >> m >> a;
+//     if(a > m && a > n){
+//         cout << 1 ;
+//     }
+//     if(a < max(n,m)&& a > min(n,m)){
+//         cout << ceil(max(n,m)/a) ;
+//     }
+//     else{
+//         cout << ceil(n/a)*ceil(m/a) ;
+//     }
+
+// }
