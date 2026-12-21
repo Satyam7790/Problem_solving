@@ -1,5 +1,8 @@
 #include <iostream> 
+#include <cmath> 
 using namespace std ;
+
+
 
 // int main(){
 //     int i = 0 ; 
@@ -214,14 +217,74 @@ using namespace std ;
 // int main(){
 //     double n , m , a ;
 //     cin >> n >> m >> a;
-//     if(a > m && a > n){
-//         cout << 1 ;
+//     if(a >= m && a >= n){
+//         cout << 1 << endl;
 //     }
-//     if(a < max(n,m)&& a > min(n,m)){
-//         cout << ceil(max(n,m)/a) ;
+//     else if(a <= max(n,m)&& a >= min(n,m)){
+//         cout << fixed << setprecsion(0) << ceil(max(n,m)/a) ;
 //     }
 //     else{
-//         cout << ceil(n/a)*ceil(m/a) ;
+//         cout << fixed << setprecision(0) << ceil(n/a)*ceil(m/a) ;
 //     }
 
+// }
+
+
+// int even_cnt(int arr[], int n ){
+//     int cnt = 0 ;
+//     for(int i = 0 ; i < n ; i++){
+//         if (arr[i]%2 ==0){
+//             cnt += 1 ;
+//         }
+//     }
+//     return cnt ;
+    
+// }
+// int odd_cnt(int arr[] , int n ){
+//     int cnt1 = 0 ;
+//     for(int z = 0 ; z < n ; z++){
+//         if (arr[z]%2 !=0){
+//             cnt1 += 1 ;
+//         }
+//     }
+//     return cnt1 ;
+    
+// }
+
+// int main(){
+//     int t ;
+//     cin >> t ; 
+//     while(t){
+//         int n ;
+//         cin >> n ;
+//         int arr[n] ;
+//         for(int j = 0 ; j < n ; j++){
+//             cin >> arr[j] ;
+//         }
+//         if(n % 2 != 0){
+//             cout << -1 ;
+//         }
+//         else{
+//             if(even_cnt(arr,n) == odd_cnt(arr,n)){
+//                 cout << 0 ;
+//             }
+//             else{
+//                 cout << abs(even_cnt(arr,n)-odd_cnt(arr,n))/2 ;
+//             }
+
+//         }
+//         t-- ;
+
+//     }
+// }
+
+// #include <iostream>
+// using namespace std ;
+
+// int main(){
+//     int n ;
+//     cin >> n ;
+    
+//     int a = pow(5,n)  ;
+//     cout << a%100 ; 
 // }
