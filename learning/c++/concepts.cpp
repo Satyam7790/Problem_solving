@@ -2,6 +2,7 @@
 #include <cmath> 
 #include <set>
 #include <string>
+#include <algorithm>
 using namespace std ;
 
 
@@ -321,3 +322,39 @@ using namespace std ;
 //     cout << n ;
 // }
 
+// int main(){
+//     int t ;
+//     cin >> t ;
+
+//     while (t > 0){
+//         int s1 , s2, s3, s4 ;
+//         cin >> s1 >> s2 >> s3>> s4 ;
+//         if ((min(s1,s2) > max(s3,s4))||(min(s3,s4)>max(s1,s2))){
+//         cout << "NO" << endl ;
+//     }
+//     else{
+//         cout << "YES" << endl ;
+//     }
+//     t-- ;
+
+//     }
+
+
+// }
+
+
+// int main(){
+//     int n , m  ;
+//     cin >> n >> m;
+//     int cnt = 0 ;
+
+//     for(int i = 0 ; i <= n ; i++){
+//         for(int j = 0 ;j<= m ;j ++){
+//             if((i*i + j == n)&&(j*j+i == m)){
+//                 cnt ++ ;
+
+//             }
+//         }
+//     }
+//     cout << cnt ;
+// }
