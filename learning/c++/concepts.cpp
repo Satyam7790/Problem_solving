@@ -1,5 +1,7 @@
 #include <iostream> 
 #include <cmath> 
+#include <set>
+#include <string>
 using namespace std ;
 
 
@@ -288,3 +290,34 @@ using namespace std ;
 //     int a = pow(5,n)  ;
 //     cout << a%100 ; 
 // }
+// int main(){
+//     cout << 14/4 ;
+// }
+
+
+// bool check(string n){
+//     int x = n.size() ;
+//     set<char> st(n.begin(), n.end());
+
+//     int y = st.size() ;
+//     if (x == y){
+//         return true ;
+//     }
+//     return false ;
+// }
+// int main(){
+//     int n ;
+//     cin >> n ;
+//     bool flag = false;
+//     n += 1 ;
+//     while (!flag){
+//         if (check(to_string(n))){
+//             flag = true ;
+//             break ;
+//         }
+//         n++ ;
+
+//     }
+//     cout << n ;
+// }
+
