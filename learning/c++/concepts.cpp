@@ -358,3 +358,38 @@ using namespace std ;
 //     }
 //     cout << cnt ;
 // }
+// int main(){
+//     string n ;
+//     cin >> n ;
+//     int i = 0 ;
+//     bool check = true ;
+//     while (i < sizeof(n)){
+//         if(((i+2)<sizeof(n)) && (n.substr(i,3)=="144")){
+//             i += 3 ;
+//         }
+//         else if(((i+1)<sizeof(n))&&(n.substr(i,2)=="14")){
+//             i += 2 ;
+//         }
+//         else if(n[i] == '1'){
+//             check = true ;
+//         }
+//         else {
+//             check = false ;
+//             break ;
+//         }
+
+//     }
+    
+// }
+
+// int main(){
+//     int k ;
+//     cin >> k ;
+//     int cnt = 0 ;
+//     while (cnt < k){
+        
+
+//     }
+//     // for (int i = 1 ; i <)
+
+// }
