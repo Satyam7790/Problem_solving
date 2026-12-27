@@ -393,3 +393,57 @@ using namespace std ;
 //     // for (int i = 1 ; i <)
 
 // }
+
+// int main(){
+//     int n;
+//     cin >> n ;
+//     int ans ;
+//     ans = ((n-1)*(n))/2 ;
+//     int last_no = 2*ans -1 ;
+//     int sums = 0 ;
+//     int i = 0 ;
+//     int no = 0 ;
+//     while(i<n){
+//         no = last_no + 2 ;
+//         cout << no << endl ;
+//         sums += no ;
+//         last_no = no ;
+//         i++ ;
+//     }
+//     cout << sums ;
+
+// }
+
+int main(){
+    int t ;
+    cin >> t ;
+    while(t ){
+        int n ;
+        cin >> n ;
+        int arr[n] ;
+        int ans = 0 ;
+        for(int j = 0 ; j <n;j++){
+            cin >> arr[j] ;
+        }
+        for (int i = 0 ; i < n-1 ; i++){
+            if (arr[i] != arr[i+1]){
+                if(i+2<n){
+                    if(arr[i+1] ==arr[i+2]){
+                        ans = i ;
+                        break ;
+                    }else{
+                        ans = i+1 ;
+                        break ;
+                    }
+                }
+                else{
+                    ans = i+1 ;
+                    break ;
+                }
+            }
+            t-- ;
+        }
+        cout << ans+1 ;
+    }
+
+}
