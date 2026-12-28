@@ -389,61 +389,109 @@ using namespace std ;
 //     while (cnt < k){
         
 
+// //     }
+// //     // for (int i = 1 ; i <)
+
+// // }
+
+// // int main(){
+// //     int n;
+// //     cin >> n ;
+// //     int ans ;
+// //     ans = ((n-1)*(n))/2 ;
+// //     int last_no = 2*ans -1 ;
+// //     int sums = 0 ;
+// //     int i = 0 ;
+// //     int no = 0 ;
+// //     while(i<n){
+// //         no = last_no + 2 ;
+// //         cout << no << endl ;
+// //         sums += no ;
+// //         last_no = no ;
+// //         i++ ;
+// //     }
+// //     cout << sums ;
+
+// // }
+
+// int main(){
+//     int t ;
+//     cin >> t ;
+//     while(t ){
+//         int n ;
+//         cin >> n ;
+//         int arr[n] ;
+//         int ans = 0 ;
+//         for(int j = 0 ; j <n;j++){
+//             cin >> arr[j] ;
+//         }
+//         for (int i = 0 ; i < n-1 ; i++){
+//             if (arr[i] != arr[i+1]){
+//                 if(i+2<n){
+//                     if(arr[i+1] ==arr[i+2]){
+//                         ans = i ;
+//                         break ;
+//                     }else{
+//                         ans = i+1 ;
+//                         break ;
+//                     }
+//                 }
+//                 else{
+//                     ans = i+1 ;
+//                     break ;
+//                 }
+//             }
+//             t-- ;
+//         }
+//         cout << ans+1 ;
 //     }
-//     // for (int i = 1 ; i <)
 
 // }
 
 // int main(){
-//     int n;
+//     int n ;
 //     cin >> n ;
-//     int ans ;
-//     ans = ((n-1)*(n))/2 ;
-//     int last_no = 2*ans -1 ;
-//     int sums = 0 ;
-//     int i = 0 ;
-//     int no = 0 ;
-//     while(i<n){
-//         no = last_no + 2 ;
-//         cout << no << endl ;
-//         sums += no ;
-//         last_no = no ;
-//         i++ ;
+//     int arr[n] ;
+//     int ans = 0 ;
+//     for(int j = 0 ; j<n;j++){
+//         cin >> arr[j] ;
 //     }
-//     cout << sums ;
+//     int mx = *max_element(arr, arr + n);
+//     for(int i = 0 ; i < n ;i++){
+//         ans += mx-arr[i] ;
 
+//     }
+//     cout << ans ;
 // }
 
-int main(){
-    int t ;
-    cin >> t ;
-    while(t ){
-        int n ;
-        cin >> n ;
-        int arr[n] ;
-        int ans = 0 ;
-        for(int j = 0 ; j <n;j++){
-            cin >> arr[j] ;
-        }
-        for (int i = 0 ; i < n-1 ; i++){
-            if (arr[i] != arr[i+1]){
-                if(i+2<n){
-                    if(arr[i+1] ==arr[i+2]){
-                        ans = i ;
-                        break ;
-                    }else{
-                        ans = i+1 ;
-                        break ;
-                    }
-                }
-                else{
-                    ans = i+1 ;
-                    break ;
-                }
-            }
-            t-- ;
-        }
-        cout << ans+1 ;
-    }
 
+
+int main(){
+    int n ;
+    cin >> n ;
+    int first = 0 ;
+    int second = 1 ;
+    int third = 1 ;
+    int i = n ;
+    if (n == 2){
+        first = 1 ;
+        second = 1 ;
+    }
+    if (n ==3){
+        cout << "1 " << "1 " <<"1" ;
+         
+    }
+    else{
+        while (i > 2){
+            third = first + second ;
+            if (third >= n){
+                break ; 
+            }
+            first = second ;
+            second = third ;
+
+            i-- ;
+        }
+        cout << first <<" "<< second <<" "<< abs(first +second -n ) ;
+    }
 }
