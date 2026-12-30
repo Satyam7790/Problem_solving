@@ -466,32 +466,66 @@ using namespace std ;
 
 
 
-int main(){
-    int n ;
-    cin >> n ;
-    int first = 0 ;
-    int second = 1 ;
-    int third = 1 ;
-    int i = n ;
-    if (n == 2){
-        first = 1 ;
-        second = 1 ;
-    }
-    if (n ==3){
-        cout << "1 " << "1 " <<"1" ;
+// int main(){
+//     int n ;
+//     cin >> n ;
+//     int first = 0 ;
+//     int second = 1 ;
+//     int third = 1 ;
+//     int i = n ;
+//     if (n == 2){
+//         first = 1 ;
+//         second = 1 ;
+//     }
+//     if (n ==3){
+//         cout << "1 " << "1 " <<"1" ;
          
-    }
-    else{
-        while (i > 2){
-            third = first + second ;
-            if (third >= n){
-                break ; 
-            }
-            first = second ;
-            second = third ;
+//     }
+//     else{
+//         while (i > 2){
+//             third = first + second ;
+//             if (third >= n){
+//                 break ; 
+//             }
+//             first = second ;
+//             second = third ;
 
-            i-- ;
-        }
-        cout << first <<" "<< second <<" "<< abs(first +second -n ) ;
-    }
-}
+//             i-- ;
+//         }
+//         cout << first <<" "<< second <<" "<< abs(first +second -n ) ;
+//     }
+// }
+
+
+
+
+// bool check(int n){
+//     int ans = 0 ;
+//     for(int i = 1 ; i <=n ;i++){
+//         if(n%i==0){
+//             ans += 1 ;
+//         }
+//     }
+//     if (ans >=3){
+//         return true ;
+//     }
+//     return false ;
+// }
+
+// int main(){
+//     int n ;
+//     cin >> n ;
+//     bool flag = false ;
+//     int i = 1 ;
+//     while (flag == false){
+//         if(check(i) == true){
+//             if(check(i+n)== true){
+//                 cout << i+n << " " << i  ;
+//                 break ;
+//             }
+
+//         }
+//         i++ ;
+
+//     }
+// }
